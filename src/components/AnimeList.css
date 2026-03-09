@@ -1,0 +1,22 @@
+.anime-row {
+  display: flex;
+  overflow-x: auto; /* Side scroll */
+  gap: 10px;
+  padding: 20px;
+  scrollbar-width: none; /* Hide scrollbar Firefox */
+}
+
+.anime-row::-webkit-scrollbar {
+  display: none; /* Hide scrollbar Chrome */
+}
+
+.anime-card {
+  flex: 0 0 auto; /* Stop cards from shrinking */
+  width: 200px;
+  transition: transform 0.3s;
+}
+
+.anime-card:hover {
+  transform: scale(1.1); /* Netflix zoom effect */
+  z-index: 10;
+}

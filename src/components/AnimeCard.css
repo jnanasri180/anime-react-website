@@ -1,0 +1,14 @@
+.anime-card {
+  width: 200px;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.anime-card:hover {
+  transform: scale(1.1);
+}
+
+.anime-image {
+  width: 100%;
+  border-radius: 10px;
+}
